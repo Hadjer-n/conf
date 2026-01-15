@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/conf/static/css/main.b96f9ee7.css",
+    "main.js": "/conf/static/js/main.92763dde.js",
+    "static/js/488.4d3e4f81.chunk.js": "/conf/static/js/488.4d3e4f81.chunk.js",
+    "static/media/nexus-logoh.png": "/conf/static/media/nexus-logoh.df37ba55895ef68cd60d.png",
+    "static/media/dr_sc.jpg": "/conf/static/media/dr_sc.8100d81ac09a8418046f.jpg",
+    "index.html": "/conf/index.html",
+    "main.b96f9ee7.css.map": "/conf/static/css/main.b96f9ee7.css.map",
+    "main.92763dde.js.map": "/conf/static/js/main.92763dde.js.map",
+    "488.4d3e4f81.chunk.js.map": "/conf/static/js/488.4d3e4f81.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b96f9ee7.css",
+    "static/js/main.92763dde.js"
+  ]
+}
